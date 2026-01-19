@@ -1,0 +1,5 @@
+{
+  "name": "GSAP Mastery Lab",
+  "description": "An interactive, step-by-step tutorial platform for learning GSAP (GreenSock Animation Platform). Features a live code editor, preview environment, and AI-powered hints to help you master modern web animations.",
+  "requestFramePermissions": []
+}
